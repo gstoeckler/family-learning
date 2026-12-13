@@ -10,3 +10,6 @@ Download v2/moonlight-connected-test.html using GitHub Download raw file and ope
 6. Send only PASS/FAIL and error text. Do not share passwords or real learning data. After acceptance, delete test accounts and synthetic history via admin, approve real account provisioning and separate HTTPS preview/release. Weekly email remains disabled.
 
 Checks completed in development: JS syntax, bundle readback, client vocabulary payload and identity isolation with mock responses, production Spanish file hash unchanged. Actual browser and network tests are still pending. No send job configured.
+
+## Browser acceptance — 2026-12-14
+Project owner reported: PASS: Moonlight Academy V2 Acceptance Test. All eight checklist steps successful (test learner login, quiz, vocabulary mission, memory pin, exam plan, profile sync, parent login and new missions visible). Owner-reported acceptance; not an independently observed browser run. Cross-device restoration/conflict testing and iPad acceptance remain open. Production family account provisioning, test account cleanup and weekly email activation remain gated; main must not be changed before release approval.
