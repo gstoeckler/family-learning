@@ -8,3 +8,7 @@ Owner reported PASS: atomic session sync; retry and access checked; synthetic da
 Mock checks of client owner binding, payload retry, local isolation, timing clamp and syntax passed. The full browser flow remains untested. Active time is estimated while visible with activity within the last 60 seconds.
 
 Remaining: browser test of learner quiz -> atomic RPC -> parent dashboard; remote history retrieval and review/pin/plan sync; dashboard-friendly topic names; weekly report delivery; real-family provisioning and deletion/retention. No email job or real-family upload is enabled.
+
+Owner reported PASS: profile sync, retry, stale-write protection and privacy. Migration 003 and its SQL test passed according to the owner; browser/device acceptance remains outstanding.
+
+Weekly report formatter, disabled-by-default server worker and migration 004 prepared; formatter checks passed, SQL and Edge Function not deployed or live tested. No emails sent, no real subscriptions or secrets configured. See WEEKLY-REPORT.md.
