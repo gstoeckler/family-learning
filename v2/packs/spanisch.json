@@ -1640,8 +1640,8 @@
       "term": "el peregrino",
       "meaning": "der Pilger",
       "language": "es-ES",
-      "context": "Vemos a ___ en Santiago.",
-      "contextHint": "Wir sehen den Pilger in Santiago."
+      "context": "___ llega a Santiago.",
+      "contextHint": "Der Pilger kommt in Santiago an."
     },
     {
       "id": "v14",
@@ -1736,7 +1736,7 @@
       "term": "vale la pena",
       "meaning": "es lohnt sich",
       "language": "es-ES",
-      "context": "Visitar Galicia ___ .",
+      "context": "Visitar Galicia ___.",
       "contextHint": "Galicien zu besuchen lohnt sich."
     },
     {
