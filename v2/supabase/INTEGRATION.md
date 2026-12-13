@@ -12,3 +12,6 @@ Remaining: browser test of learner quiz -> atomic RPC -> parent dashboard; remot
 Owner reported PASS: profile sync, retry, stale-write protection and privacy. Migration 003 and its SQL test passed according to the owner; browser/device acceptance remains outstanding.
 
 Weekly report formatter, disabled-by-default server worker and migration 004 prepared; formatter checks passed, SQL and Edge Function not deployed or live tested. No emails sent, no real subscriptions or secrets configured. See WEEKLY-REPORT.md.
+
+## Browser acceptance — 2026-12-14
+Project owner reported: PASS: Moonlight Academy V2 Acceptance Test. All eight checklist steps successful (test learner login, quiz, vocabulary mission, memory pin, exam plan, profile sync, parent login and new missions visible). Owner-reported acceptance; not an independently observed browser run. Cross-device restoration/conflict testing and iPad acceptance remain open. Production family account provisioning, test account cleanup and weekly email activation remain gated; main must not be changed before release approval.
