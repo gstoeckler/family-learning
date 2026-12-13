@@ -1,0 +1,12 @@
+import test from "node:test";import assert from "node:assert/strict";import {readFileSync} from "node:fs";import {correct,validatePack,nextReview,accuracy,plan,readState,saveState} from "./engine.js";
+const load=name=>JSON.parse(readFileSync(new URL("./packs/"+name,import.meta.url),"utf8"));
+const es=load("spanisch.json"),bio=load("biologie-demo.json");
+test("Spanish content migrates",()=>{assert.equal(es.questions.length,114);assert.equal(es.vocabulary.length,34);assert.deepEqual(validatePack(es),[])});
+test("A second subject needs no engine changes",()=>assert.deepEqual(validatePack(bio),[]));
+test("Accents are not discarded",()=>assert.equal(correct("hablo",["habló"]),false));
+test("Case and NFC are normalized",()=>assert.equal(correct(" HABLO\u0301 ",["habló"]),true));
+test("Successful review gets one day",()=>assert.equal(nextReview(null,true,0).due,86400000));
+test("Failed review gets ten minutes",()=>assert.equal(nextReview({level:3},false,0).due,600000));
+test("Empty score is unknown",()=>assert.equal(accuracy([]).percent,null));
+test("Plan obeys time budget",()=>assert.ok(plan(es.topics,[],25).reduce((s,x)=>s+x.minutes,0)<=25));
+test("Storage round trip",()=>{const store={data:{},setItem(k,v){this.data[k]=v},getItem(k){return this.data[k]}};const s=readState(store);s.goals.push({target:15});assert.equal(saveState(store,s),true);assert.deepEqual(readState(store),s)});
