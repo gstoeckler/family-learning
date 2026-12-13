@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "bio-zelle-demo",
-  "version": 1,
+  "version": 2,
   "subject": "Biologie",
   "title": "Die Zelle · Beispielpaket",
   "language": "de-DE",
@@ -12,7 +12,15 @@
       "subtitle": "Ein allgemeines Beispiel",
       "minutes": 10,
       "lesson": "<p>Der Zellkern enthält den größten Teil der Erbinformation einer eukaryotischen Zelle. Mitochondrien bilden einen großen Teil des ATP bei der Zellatmung.</p>",
-      "audio": "Der Zellkern enthält Erbinformation. Mitochondrien helfen bei der ATP-Bildung."
+      "audio": "Der Zellkern enthält Erbinformation. Mitochondrien helfen bei der ATP-Bildung.",
+      "learningAid": {
+        "rule": "Der Zellkern enthält den größten Teil der DNA einer typischen tierischen Zelle. ATP ist ein direkt nutzbarer Energieträger.",
+        "hook": "Zellkern = Bibliothek der Baupläne; ATP = Energiewährung.",
+        "simple": "Die DNA speichert Erbinformation. ATP überträgt Energie für viele Zellprozesse.",
+        "story": "In einer kleinen Stadt liegt der Bauplan in der Bibliothek. Für die Arbeit bezahlen die Zellen mit ATP.",
+        "example": "Zellkern → DNA; ATP → Energieübertragung. Mitochondrien bilden einen großen Teil des ATP bei der Zellatmung.",
+        "audio": "Der Zellkern enthält den größten Teil der Erbinformation. ATP überträgt Energie."
+      }
     }
   ],
   "questions": [
