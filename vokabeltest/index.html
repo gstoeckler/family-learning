@@ -1,0 +1,139 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Moonlight Academy · Vokabeltest Galicia</title><style>:root{color-scheme:dark;--bg:#241D37;--card:#3C2C59;--text:#F1E5FF;--muted:#C6A7F2;--gold:#E8C787;--rose:#E9B4D3;--line:#75618F;--heading:"Cormorant Garamond",Georgia,serif;--body:"DM Sans",system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 var(--body)}main{max-width:980px;margin:auto;padding:20px 20px 72px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:18px}h1,h2,h3{font-family:var(--heading);line-height:1.15;margin:0 0 12px}h1{font-size:clamp(2rem,6vw,3.8rem)}h2{font-size:2rem}p{margin:.5em 0 1em}.eyebrow{letter-spacing:.15em;font-size:.8rem;color:var(--gold)}.muted,small{color:var(--muted)}.hero{padding:38px 0 22px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-bottom:12px}.card h3{font-size:1.5rem}.actions{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}button,a.button,input,select{font:inherit;border:1px solid var(--line);border-radius:12px;padding:12px 16px;min-height:48px}button,a.button{background:var(--gold);color:#241D37;font-weight:700;cursor:pointer;text-decoration:none}button.secondary,a.secondary{background:transparent;color:var(--text)}button:disabled{opacity:.55;cursor:default}input,select{background:var(--bg);color:var(--text);max-width:100%}input[type=text]{width:100%}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--rose);outline-offset:3px}label{display:block;margin:10px 0}a{color:var(--gold)}table{width:100%;border-collapse:collapse;font-size:.9rem}td,th{padding:6px;border-bottom:1px solid var(--line);text-align:left}.scroll{overflow:auto}.feedback{border-left:4px solid var(--gold);padding:10px 14px;margin:12px 0}.bad{border-color:var(--rose)}.pill{display:inline-block;color:var(--gold);font-size:.85rem}footer{margin-top:30px;color:var(--muted);font-size:.85rem}.choice{width:100%;text-align:left}.stat{font-size:2rem;font-weight:700;color:var(--gold)}@media(max-width:500px){main{padding:12px 12px 60px}.card{padding:16px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+/* Moonlight Academy experience: restrained celestial design, no animated distractions. */
+body{background:var(--bg)}.hero{position:relative;padding:48px 0 30px}.hero h1{color:#E8D6FF;font-weight:600}.hero .eyebrow{letter-spacing:.22em}.card{box-shadow:0 10px 24px #120D2026}.card .card{background:#352A49;box-shadow:none;border-color:#75618F}.plan-line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding:10px 0}.plan-line p{margin:0;flex:1}.plan-line button{flex-shrink:0}.meaning{font-size:1.35rem;color:var(--gold);font-weight:600}label input,label select{display:block;width:100%;margin-top:5px}input[type=number]{max-width:16rem}#cloud-status{font-size:.85rem;color:var(--muted)}button:hover:not(:disabled),a.button:hover{filter:brightness(1.08)}@media(max-width:600px){header .button,header button{font-size:.85rem;padding:10px 12px}.hero{padding:30px 0 18px}.plan-line button{width:100%}}
+/* Academy UI v2.1: compact icon nav, persistent exam focus and student dashboard. */
+[hidden]{display:none!important}
+:root{--surface:#332744;--surface-hi:#45345D;--border-soft:#65517D}
+body{background:var(--bg);font-size:16px}
+main{max-width:1060px;padding-top:0}
+.top-shell{position:sticky;top:0;z-index:20;background:#241D37F7;padding:12px 0 5px;box-shadow:0 12px 22px #241D3755}
+.academy-header{padding:10px 0 13px;border-bottom:1px solid #5C4B71;gap:12px;flex-wrap:nowrap}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}.brand>svg{width:36px;height:36px;flex:none;color:var(--gold)}.brand-name{font-family:var(--heading);font-size:clamp(1.05rem,3vw,1.55rem);font-weight:600;line-height:1.1;display:block}.brand small{display:block;font-size:.57rem;letter-spacing:.13em;color:var(--muted);margin-top:5px}
+.icon-nav{display:flex;gap:5px;align-items:center;flex:none}.icon-button,header .icon-button{width:46px;height:46px;min-height:46px;display:inline-flex;align-items:center;justify-content:center;padding:0;border:1px solid transparent;border-radius:13px;background:transparent;color:var(--muted);text-decoration:none}.icon-button svg{width:23px;height:23px}.icon-button[aria-current=page]{background:#4C395F;border-color:#75618F;color:var(--gold)}.icon-button:hover{background:#45345D;color:var(--gold)}
+.exam-strip{margin-top:12px;padding:13px 15px;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) auto;align-items:center;gap:15px;background:linear-gradient(115deg,#49365F,#352945);border:1px solid #75618F;border-radius:17px}
+.exam-date,.exam-progress{display:flex;flex-direction:column;gap:3px;min-width:0}.exam-strip small{font-size:.67rem;letter-spacing:.08em;font-weight:650}.exam-date strong{font-size:1.05rem;font-weight:600;line-height:1.3}.countdown{color:var(--gold);font-size:.83rem;font-weight:600}.exam-progress span{font-size:.73rem;line-height:1.3}.strip-link.secondary{min-height:40px;padding:8px 12px;font-size:.8rem;border-color:#8D76A4;color:var(--gold)}
+progress{appearance:none;display:block;width:100%;height:8px;border:0;border-radius:99px;background:#1E172D;overflow:hidden;margin:6px 0 12px;accent-color:var(--gold)}progress::-webkit-progress-bar{background:#1E172D;border-radius:99px}progress::-webkit-progress-value{background:linear-gradient(90deg,#AC8BD4,#E8C787);border-radius:99px}progress::-moz-progress-bar{background:#E8C787;border-radius:99px}.exam-strip progress{margin:2px 0}
+.save-status{font-size:.72rem;color:#BAA5D3;margin:4px 3px 0;text-align:right;min-height:1.1em}
+.account-panel{margin-top:12px}.account-panel details{padding:10px 0;border-top:1px solid var(--border-soft)}.account-panel summary{cursor:pointer;color:var(--gold)}
+.hero{padding:30px 0 24px}.hero h1{font-size:clamp(2.4rem,5vw,3.8rem);letter-spacing:-.025em}.dashboard-hero p{margin-bottom:0}
+.card{background:linear-gradient(150deg,#413154,#36294B);border:1px solid var(--border-soft);border-radius:20px;padding:22px;box-shadow:0 8px 24px #120D2026}.metric-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:20px}.metric-grid .card{padding:18px;margin:0}.metric-grid small{font-size:.76rem;display:block}.metric-grid .stat{font-size:clamp(1.45rem,3.5vw,2.1rem);line-height:1.25;margin-top:8px;font-variant-numeric:tabular-nums}
+button,a.button{border-radius:13px}button.secondary,a.secondary{border-color:var(--border-soft)}
+#app>h1{margin-top:24px}#app>h2{margin-top:20px}footer{font-size:.75rem;opacity:.8}
+@media(max-width:680px){main{padding:0 14px 60px}.brand>svg{width:28px;height:28px}.brand{gap:6px}.brand small{font-size:.5rem}.icon-nav{gap:0}.icon-button,header .icon-button{width:43px;height:43px;min-height:43px}.icon-button svg{width:21px;height:21px}.exam-strip{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;padding:11px}.strip-link{grid-column:1/-1;min-height:36px!important;justify-self:stretch}.metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card{padding:18px}.top-shell{padding-top:6px}}
+@media(max-width:390px){.brand small{display:none}.brand-name{font-size:.96rem}.brand>svg{width:23px;height:23px}.icon-button,header .icon-button{width:40px;height:44px;min-height:44px}.exam-date strong{font-size:.92rem}.exam-strip small{font-size:.59rem}}
+
+/* Subtle, non-interactive moonlight particles behind all app screens. */
+#moonlight-waves{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+#moonlight-waves[hidden]{display:none!important}
+main{position:relative;z-index:1}
+.motion-setting{display:flex;justify-content:flex-end;margin-top:12px}
+.account-panel .motion-setting{justify-content:flex-start}
+.motion-toggle.secondary{font-size:.76rem;min-height:44px;padding:8px 12px;color:var(--muted)}
+@media(prefers-reduced-motion:reduce){#moonlight-waves{display:none!important}}
+
+
+/* V2.2.2: one solid backdrop; no gradient tiling or viewport pseudo-element. */
+html,body{min-height:100%;background:#241D37}
+body{min-height:100vh;isolation:isolate}
+body::before{content:none;display:none}
+#moonlight-waves{position:fixed;inset:0;width:100%;height:100%;background:transparent;z-index:0;pointer-events:none}
+main{position:relative;z-index:1}
+section{background:#3C2C59;border:1px solid #75618F;border-radius:20px;padding:22px;margin:16px 0}button,select{margin:5px}input{width:100%;margin:12px 0}.wordrow{display:grid;grid-template-columns:1fr 1fr auto;gap:12px;align-items:center;padding:8px;border-bottom:1px solid #75618F}.wordrow button{padding:8px}main{max-width:850px}#app h1{font-size:clamp(1.7rem,5vw,3rem)}header{padding-top:16px}.solution{font-size:1.5rem;color:var(--gold)}@media(max-width:500px){.wordrow{grid-template-columns:1fr 1fr auto;font-size:.85rem}}</style></head><body><main><header><strong>☾ Moonlight Academy</strong><button id="home" class="secondary" aria-label="Dashboard">⌂</button></header><aside class="card"><small>VOKABELTEST · 15. DEZEMBER</small><p id="progress"></p><progress max="46" value="0"></progress></aside><div id="app"></div><footer>Fortschritt auf diesem Gerät · Keine Anmeldung</footer></main><script>const words=[["la comunidad (autónoma)","die autonome Region","la comunidad autónoma|la comunidad"],["encantar a alguien","jdm sehr gefallen; etw. sehr mögen","encantar a alguien|encantar"],["el País Vasco","das Baskenland"],["es más","mehr noch"],["el/la mejor + sust.","der/die/das beste + Substantiv","el mejor|la mejor|el/la mejor"],["el paisaje","die Landschaft"],["celta","keltisch"],["estar presente","vertreten sein; gegenwärtig sein"],["la tradición","die Tradition"],["la gaita","der Dudelsack"],["a pesar de que","obwohl"],["gallego/-a","galicisch","gallego|gallega|gallego/-a"],["el/la peor + sust.","der/die/das schlechteste + Substantiv","el peor|la peor|el/la peor"],["el desastre natural","die Naturkatastrophe"],["el desastre","die Katastrophe"],["natural","Natur-"],["el paraíso","das Paradies"],["la isla","die Insel"],["comunicarse","kommunizieren"],["Portugal","Portugal"],["práctico/-a","praktisch","práctico|práctica|práctico/-a"],["según","laut; gemäß"],["Europa","Europa"],["nacer","geboren werden"],["el Camino de Santiago","der Jakobsweg"],["el senderismo","das Wandern"],["antiguo/-a","alt","antiguo|antigua|antiguo/-a"],["el continente","der Kontinent"],["el/la peregrino/-a","der/die Pilger/in","el peregrino|la peregrina|el/la peregrino/-a"],["caminar","wandern; zu Fuß gehen"],["el restaurante","das Restaurant"],["además de + sust.","abgesehen von + Substantiv","además de"],["el jamón serrano","der Serrano-Schinken"],["el pulpo","der Krake"],["el pescado","der Fisch"],["el marisco","die Meeresfrucht"],["hay que + inf.","man muss + Inf.","hay que"],["estar bueno/-a","gut schmecken","estar bueno|estar buena|estar bueno/-a"],["el castellano","Kastilisch; Spanisch"],["sorprendente","überraschend"],["la asignatura obligatoria","das Pflichtfach"],["obligatorio/-a","verpflichtend","obligatorio|obligatoria|obligatorio/-a"],["el bachillerato","das Abitur; die Oberstufe"],["no solo... también","nicht nur... sondern auch","no solo también|no solo... también"],["eso","das; das da"],["extranjero/-a","fremd; ausländisch","extranjero|extranjera|extranjero/-a"]];const root=document.querySelector("#app");let S={};try{S=JSON.parse(localStorage.getItem("galicia-vocab-202612")||"{}")}catch{};let run=null;const norm=s=>s.normalize("NFC").toLowerCase().trim().replace(/[.,…]/g," ").replace(/\s+/g," ").trim();function save(){try{localStorage.setItem("galicia-vocab-202612",JSON.stringify(S))}catch{}}function el(p,t,v){let x=document.createElement(t);if(v!==undefined)x.textContent=v;p.append(x);return x}function b(p,t,fn){let x=el(p,"button",t);x.onclick=fn;return x}function card(){return el(root,"section")}function clear(){root.replaceChildren();update()}function update(){let n=words.filter((_,i)=>["de","es"].every(d=>(S[i+":"+d]?.streak||0)>=2)).length;document.querySelector("#progress").textContent=n+" / "+words.length+" sicher in beiden Richtungen (2 richtige Antworten nacheinander)";document.querySelector("progress").value=n}function speak(i){if(!window.speechSynthesis)return;let u=new SpeechSynthesisUtterance((words[i][2]||words[i][0]).split("|")[0]);u.lang="es-ES";u.rate=.85;speechSynthesis.cancel();speechSynthesis.speak(u)}function shuffle(a){for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}function start(mode,dir,weak=false){let q=shuffle(words.map((_,i)=>i).filter(i=>!weak||(S[i+":"+dir]?.streak||0)<2));if(!q.length){alert("Alle Wörter in dieser Richtung sind sicher!");return}run={mode,dir,q,pos:0,right:0,wrong:[],results:[]};show()}function home(){run=null;clear();el(root,"h1","Vocabulary Studio");el(root,"p","46 Vokabeln · Galicia · Dein Prüfungstraining");let c=card();el(c,"h2","Deine nächste Mission");let dir=el(c,"select");for(let [v,t] of [["es","Deutsch → Spanisch"],["de","Spanisch → Deutsch"]]){let o=el(dir,"option",t);o.value=v}b(c,"Karteikarten",()=>start("cards",dir.value));b(c,"Schreibtraining",()=>start("write",dir.value));b(c,"Unsichere Wörter üben",()=>start("write",dir.value,true));b(c,"Prüfungssimulation",()=>start("test",dir.value));b(c,"Diktat",()=>start("listen","es"));b(c,"Vokabelliste",list);let d=card();el(d,"h2","Dein Fortschritt");for(let k of ["es","de"]){let n=words.filter((_,i)=>(S[i+":"+k]?.streak||0)>=2).length;el(d,"p",(k==="es"?"Deutsch → Spanisch":"Spanisch → Deutsch")+": "+n+" / "+words.length+" sicher")}el(d,"p","Artikel und Akzente zählen. Karteikarten sind Selbsteinschätzungen; sie zählen nicht als schriftlich sicher.");}function list(){clear();el(root,"h1","Alle Vokabeln");words.forEach((w,i)=>{let r=el(root,"div");r.className="wordrow";el(r,"strong",w[0]);el(r,"span",w[1]);b(r,"🔊",()=>speak(i)).setAttribute("aria-label","Spanisch anhören")});b(root,"Zurück",home)}function show(){clear();if(run.pos>=run.q.length){result();return}let i=run.q[run.pos],w=words[i],c=card();el(c,"small",(run.pos+1)+" / "+run.q.length);el(c,"h1",run.mode==="listen"?"Höre das Wort":w[run.dir==="es"?1:0]);let answers=run.dir==="es"?(w[2]||w[0]).split("|"):w[1].split(";").map(s=>s.trim());if(run.mode==="listen")b(c,"🔊 Anhören",()=>speak(i));else if(run.dir==="de"&&run.mode!=="test")b(c,"🔊 Anhören",()=>speak(i));let locked=false;function record(ok,self=false){if(locked)return;locked=true;run.results.push({i,ok});if(ok)run.right++;else run.wrong.push(i);if(!self){let k=i+":"+run.dir;S[k]={streak:ok?(S[k]?.streak||0)+1:0};save()}run.pos++;show()}if(run.mode==="cards"){b(c,"Lösung aufdecken",()=>{if(c.querySelector(".solution"))return;let p=el(c,"p",w[run.dir==="es"?0:1]);p.className="solution";b(c,"Noch unsicher",()=>record(false,true));b(c,"Kann ich",()=>record(true,true));if(run.dir==="es")b(c,"🔊 Anhören",()=>speak(i))})}else{let form=el(c,"form"),input=el(form,"input");input.placeholder="Deine Antwort";input.autocomplete="off";input.autocapitalize="off";input.spellcheck=false;input.setAttribute("aria-label","Antwort");let accents=el(form,"div");for(let a of "áéíóúñü"){let x=b(accents,a,()=>{input.value+=a;input.focus()});x.type="button"}let submit=el(form,"button","Prüfen");submit.type="submit";form.onsubmit=e=>{e.preventDefault();if(locked||submit.disabled)return;let ok=answers.some(a=>norm(a)===norm(input.value));if(run.mode==="test"){record(ok);return}submit.disabled=true;input.disabled=true;el(c,"p",ok?"Richtig!":"Lösung: "+w[run.dir==="es"?0:1]);b(c,"Weiter",()=>record(ok));if(!ok&&run.dir==="de")b(c,"Meine Übersetzung ist gleichwertig",()=>record(true,true));};let skip=b(c,"Weiß ich nicht",()=>{if(run.mode==="test")record(false);else{submit.disabled=true;input.disabled=true;el(c,"p","Lösung: "+w[run.dir==="es"?0:1]);b(c,"Weiter",()=>record(false));skip.disabled=true}}); }b(root,"Mission beenden",()=>{if(confirm("Mission beenden?"))home()})}function result(){clear();el(root,"h1","Mission geschafft!");el(root,"p",run.right+" / "+run.q.length+" richtig oder selbst als sicher bewertet");if(run.wrong.length){let c=card();el(c,"h2","Noch einmal üben");for(let i of run.wrong)el(c,"p",words[i][0]+" — "+words[i][1]);b(c,"Nur diese Wörter wiederholen",()=>{run={mode:"write",dir:run.dir,q:shuffle([...run.wrong]),pos:0,right:0,wrong:[],results:[]};show()})}b(root,"Zum Dashboard",home)}document.querySelector("#home").onclick=home;home();</script><script>// Moonlight Academy — decorative floating particles, inspired by the workshop timer.
+// No network access, no account data; motion preference is local to this device.
+(() => {
+  "use strict";
+  if (document.getElementById("moonlight-waves")) return;
+  const canvas = document.createElement("canvas");
+  canvas.id = "moonlight-waves";
+  canvas.setAttribute("aria-hidden", "true");
+  let ctx;
+  try { ctx = canvas.getContext("2d"); } catch { return; }
+  if (!ctx) return;
+  document.body.prepend(canvas);
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const key = "moonlight-background-motion";
+  let userOff = false;
+  try { userOff = localStorage.getItem(key) === "off"; } catch {}
+  let width = 0, height = 0, dots = [], frame = null, lastDraw = -Infinity, pageActive = true;
+  const setting = document.createElement("div");
+  setting.className = "motion-setting";
+  const toggle = document.createElement("button");
+  toggle.type = "button";
+  toggle.className = "secondary motion-toggle";
+  setting.append(toggle);
+  const destination = document.getElementById("account-panel") || document.querySelector("main");
+  if (destination) destination.append(setting);
+  const colors = ["198,167,242", "198,167,242", "232,199,135", "233,180,211"];
+  function resize() {
+    width = Math.max(1, window.innerWidth);
+    height = Math.max(1, window.innerHeight);
+    const ratio = Math.min(window.devicePixelRatio || 1, 1.75);
+    canvas.width = Math.floor(width * ratio);
+    canvas.height = Math.floor(height * ratio);
+    ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+    const count = Math.max(36, Math.min(92, Math.floor(width / 17)));
+    dots = Array.from({length: count}, (_, i) => ({
+      x: (i / count) * width + Math.random() * 22,
+      baseY: height * (0.12 + Math.random() * 0.80),
+      radius: 1.1 + Math.random() * 2.0,
+      speed: 0.00011 + Math.random() * 0.00015,
+      phase: Math.random() * Math.PI * 2,
+      amplitude: 12 + Math.random() * 36,
+      alpha: 0.16 + Math.random() * 0.24,
+      color: colors[i % colors.length]
+    }));
+  }
+  function draw(time) {
+    ctx.clearRect(0, 0, width, height);
+    for (const dot of dots) {
+      const wave = Math.sin(dot.x * 0.008 + time * dot.speed * 5 + dot.phase);
+      const driftX = Math.sin(time * dot.speed + dot.phase) * 20;
+      ctx.beginPath();
+      ctx.arc(dot.x + driftX, dot.baseY + wave * dot.amplitude, dot.radius, 0, Math.PI * 2);
+      ctx.fillStyle = "rgba(" + dot.color + "," + dot.alpha + ")";
+      ctx.fill();
+    }
+  }
+  function enabled() { return !userOff && !reduced.matches; }
+  function running() { return enabled() && !document.hidden && pageActive; }
+  function stop() {
+    if (frame !== null) window.cancelAnimationFrame(frame);
+    frame = null;
+  }
+  function tick(time) {
+    frame = null;
+    if (!running()) return;
+    if (time - lastDraw >= 1000 / 30 - 1) {
+      draw(time);
+      lastDraw = time;
+    }
+    frame = window.requestAnimationFrame(tick);
+  }
+  function refresh() {
+    const on = enabled();
+    canvas.hidden = !on;
+    toggle.textContent = reduced.matches ? "Hintergrundanimation aus (Systemeinstellung)" :
+      on ? "Hintergrundanimation ausschalten" : "Hintergrundanimation einschalten";
+    toggle.disabled = reduced.matches;
+    if (!running()) { stop(); return; }
+    if (frame === null) {
+      lastDraw = -Infinity;
+      frame = window.requestAnimationFrame(tick);
+    }
+  }
+  toggle.addEventListener("click", () => {
+    userOff = !userOff;
+    try { localStorage.setItem(key, userOff ? "off" : "on"); } catch {}
+    refresh();
+  });
+  window.addEventListener("resize", resize, {passive: true});
+  document.addEventListener("visibilitychange", refresh);
+  window.addEventListener("pagehide", () => { pageActive = false; stop(); });
+  window.addEventListener("pageshow", () => { pageActive = true; resize(); refresh(); });
+  if (reduced.addEventListener) reduced.addEventListener("change", refresh);
+  else if (reduced.addListener) reduced.addListener(refresh);
+  resize();
+  refresh();
+})();
+</script></body></html>
