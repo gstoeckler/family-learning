@@ -10,6 +10,13 @@ main{position:relative;z-index:1}
 .account-panel .motion-setting{justify-content:flex-start}
 .motion-toggle.secondary{font-size:.76rem;min-height:44px;padding:8px 12px;color:var(--muted)}
 @media(prefers-reduced-motion:reduce){#moonlight-waves{display:none!important}}
+
+/* Seamless viewport backdrop: never tile the gradient at the content's lower edge. */
+html{min-height:100%;background:var(--bg)}
+body{min-height:100vh;background:none;isolation:isolate}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse at 85% 0%,#3C2D55 0,transparent 36rem);background-repeat:no-repeat}
+#moonlight-waves{z-index:1}
+main{position:relative;z-index:2}
 </style></head><body><main><header><div><div class="eyebrow">☾ MOONLIGHT ACADEMY</div><small>Offline-Vorschau · Learning Experience</small></div><button id="cloud-login" hidden disabled>Testkonto</button><button id="cloud-retry" hidden disabled>Upload</button><button id="home" class="secondary">Übersicht</button></header><p id="cloud-status" role="status">Gastmodus · nur lokal</p><div id="app" aria-live="polite"><p>Lernwelten werden geladen …</p></div><footer>Offline-Vorschau · Keine Netzwerkverbindung oder Cloud-Synchronisation · Testfortschritt getrennt gespeichert</footer></main><script>const normalize=s=>String(s??"").normalize("NFC").trim().toLocaleLowerCase().replace(/\s+/g," ");
 const correct=(answer,answers)=>answers.some(a=>normalize(a)===normalize(answer));
 function nextReview(previous,ok,now=Date.now()){const steps=[1,3,7,14,30];const level=ok?Math.min(steps.length,(previous?.level||0)+1):0;return {level,due:now+(ok?steps[level-1]*86400000:600000),last:now};}
