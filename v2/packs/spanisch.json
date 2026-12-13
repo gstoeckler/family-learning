@@ -1544,8 +1544,8 @@
       "term": "la comunidad autónoma",
       "meaning": "die autonome Gemeinschaft",
       "language": "es-ES",
-      "context": "Galicia es una ___.",
-      "contextHint": "Galicien ist eine autonome Gemeinschaft."
+      "context": "Galicia es ___ que estudiamos.",
+      "contextHint": "Galicien ist die autonome Gemeinschaft, die wir behandeln."
     },
     {
       "id": "v2",
@@ -1607,157 +1607,209 @@
       "id": "v9",
       "term": "la isla",
       "meaning": "die Insel",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "Visitamos ___.",
+      "contextHint": "Wir besuchen die Insel."
     },
     {
       "id": "v10",
       "term": "la lengua oficial",
       "meaning": "die Amtssprache",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "Aprendemos ___.",
+      "contextHint": "Wir lernen die Amtssprache."
     },
     {
       "id": "v11",
       "term": "el gallego",
       "meaning": "das Galicische",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "En Galicia se habla ___.",
+      "contextHint": "In Galicien spricht man Galicisch."
     },
     {
       "id": "v12",
       "term": "el castellano",
       "meaning": "das Kastilische / Spanische",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "También se habla ___.",
+      "contextHint": "Man spricht auch Kastilisch."
     },
     {
       "id": "v13",
       "term": "el peregrino",
       "meaning": "der Pilger",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "Vemos a ___ en Santiago.",
+      "contextHint": "Wir sehen den Pilger in Santiago."
     },
     {
       "id": "v14",
       "term": "el camino",
       "meaning": "der Weg",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "Seguimos ___ hasta Santiago.",
+      "contextHint": "Wir folgen dem Weg bis Santiago."
     },
     {
       "id": "v15",
       "term": "la capital",
       "meaning": "die Hauptstadt",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "Santiago es ___ de Galicia.",
+      "contextHint": "Santiago ist die Hauptstadt Galiciens."
     },
     {
       "id": "v16",
       "term": "el pulpo",
       "meaning": "der Tintenfisch / Krake",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "Probamos ___ en el restaurante.",
+      "contextHint": "Wir probieren den Tintenfisch im Restaurant."
     },
     {
       "id": "v17",
       "term": "el pimiento",
       "meaning": "die Paprika",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "Corto ___ para cocinar.",
+      "contextHint": "Ich schneide die Paprika zum Kochen."
     },
     {
       "id": "v18",
       "term": "el pescado",
       "meaning": "der Fisch (als Essen)",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "Comemos ___ con patatas.",
+      "contextHint": "Wir essen Fisch mit Kartoffeln."
     },
     {
       "id": "v19",
       "term": "el marisco",
       "meaning": "die Meeresfrüchte",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "Me gusta ___ fresco.",
+      "contextHint": "Ich mag frische Meeresfrüchte."
     },
     {
       "id": "v20",
       "term": "el plato",
       "meaning": "das Gericht",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "Pedimos ___ típico.",
+      "contextHint": "Wir bestellen das typische Gericht."
     },
     {
       "id": "v21",
       "term": "la asignatura",
       "meaning": "das Schulfach",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "Me gusta ___ de español.",
+      "contextHint": "Mir gefällt das Schulfach Spanisch."
     },
     {
       "id": "v22",
       "term": "obligatorio",
       "meaning": "verpflichtend",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "Este ejercicio es ___.",
+      "contextHint": "Diese Übung ist verpflichtend."
     },
     {
       "id": "v23",
       "term": "extranjero",
       "meaning": "ausländisch",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "Es un estudiante ___.",
+      "contextHint": "Er ist ein ausländischer Schüler."
     },
     {
       "id": "v24",
       "term": "llover",
       "meaning": "regnen",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "En invierno suele ___.",
+      "contextHint": "Im Winter regnet es häufig."
     },
     {
       "id": "v25",
       "term": "vale la pena",
       "meaning": "es lohnt sich",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "Visitar Galicia ___ .",
+      "contextHint": "Galicien zu besuchen lohnt sich."
     },
     {
       "id": "v26",
       "term": "impresionante",
       "meaning": "beeindruckend",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "El paisaje es ___.",
+      "contextHint": "Die Landschaft ist beeindruckend."
     },
     {
       "id": "v27",
       "term": "el desastre",
       "meaning": "die Katastrophe",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "Recordamos ___ de 2002.",
+      "contextHint": "Wir erinnern uns an die Katastrophe von 2002."
     },
     {
       "id": "v28",
       "term": "el senderismo",
       "meaning": "das Wandern",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "Me gusta ___.",
+      "contextHint": "Ich mag das Wandern."
     },
     {
       "id": "v29",
       "term": "el paraíso",
       "meaning": "das Paradies",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "Parece ___.",
+      "contextHint": "Es sieht aus wie das Paradies."
     },
     {
       "id": "v30",
       "term": "la televisión",
       "meaning": "das Fernsehen",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "Vemos ___ por la noche.",
+      "contextHint": "Wir schauen abends fern."
     },
     {
       "id": "v31",
       "term": "el norte",
       "meaning": "der Norden",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "Viajamos hacia ___.",
+      "contextHint": "Wir reisen in Richtung Norden."
     },
     {
       "id": "v32",
       "term": "el invierno",
       "meaning": "der Winter",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "En ___ hace frío.",
+      "contextHint": "Im Winter ist es kalt."
     },
     {
       "id": "v33",
       "term": "ayer",
       "meaning": "gestern",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "___ visité a mi amiga.",
+      "contextHint": "Gestern besuchte ich meine Freundin."
     },
     {
       "id": "v34",
       "term": "de repente",
       "meaning": "plötzlich",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "___ sonó el teléfono.",
+      "contextHint": "Plötzlich klingelte das Telefon."
     }
   ]
 }
