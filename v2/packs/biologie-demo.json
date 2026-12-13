@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "bio-zelle-demo",
+  "version": 1,
+  "subject": "Biologie",
+  "title": "Die Zelle · Beispielpaket",
+  "language": "de-DE",
+  "topics": [
+    {
+      "id": "cell",
+      "title": "Zellbausteine",
+      "subtitle": "Ein allgemeines Beispiel",
+      "minutes": 10,
+      "lesson": "<p>Der Zellkern enthält den größten Teil der Erbinformation einer eukaryotischen Zelle. Mitochondrien bilden einen großen Teil des ATP bei der Zellatmung.</p>",
+      "audio": "Der Zellkern enthält Erbinformation. Mitochondrien helfen bei der ATP-Bildung."
+    }
+  ],
+  "questions": [
+    {
+      "id": "b1",
+      "topicId": "cell",
+      "prompt": "Welcher Zellbestandteil enthält den größten Teil der Erbinformation einer typischen tierischen Zelle?",
+      "answers": [
+        "Zellkern"
+      ],
+      "options": [
+        "Zellkern",
+        "Zellmembran",
+        "Ribosom"
+      ],
+      "explanation": "Der Zellkern enthält den größten Teil der DNA.",
+      "audio": "Zellkern"
+    },
+    {
+      "id": "b2",
+      "topicId": "cell",
+      "prompt": "Welches Molekül dient als direkt nutzbarer Energieträger?",
+      "answers": [
+        "ATP"
+      ],
+      "options": [
+        "ATP",
+        "DNA",
+        "Wasser"
+      ],
+      "explanation": "ATP überträgt Energie für viele Prozesse der Zelle.",
+      "audio": "ATP"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "bv1",
+      "term": "Zellkern",
+      "meaning": "enthält den größten Teil der Erbinformation",
+      "language": "de-DE"
+    },
+    {
+      "id": "bv2",
+      "term": "ATP",
+      "meaning": "direkt nutzbarer Energieträger",
+      "language": "de-DE"
+    }
+  ]
+}
