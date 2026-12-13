@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "es-indefinido-galicia",
-  "version": 1,
+  "version": 2,
   "subject": "Spanisch",
   "title": "Indefinido & Galicia",
   "language": "es-ES",
@@ -12,7 +12,15 @@
       "subtitle": "Regelmäßige Verben",
       "minutes": 15,
       "lesson": "<p>Der Stamm bleibt, die Endung tanzt! Streiche <b>-ar, -er oder -ir</b> und hänge die passende Endung an.</p><table><tr><th>Person</th><th>hablar</th><th>comer</th><th>vivir</th></tr><tr><td>yo</td><td>habl<b>é</b></td><td>com<b>í</b></td><td>viv<b>í</b></td></tr><tr><td>tú</td><td>habl<b>aste</b></td><td>com<b>iste</b></td><td>viv<b>iste</b></td></tr><tr><td>él/ella</td><td>habl<b>ó</b></td><td>com<b>ió</b></td><td>viv<b>ió</b></td></tr><tr><td>nosotros</td><td>habl<b>amos</b></td><td>com<b>imos</b></td><td>viv<b>imos</b></td></tr><tr><td>vosotros</td><td>habl<b>asteis</b></td><td>com<b>isteis</b></td><td>viv<b>isteis</b></td></tr><tr><td>ellos/ellas</td><td>habl<b>aron</b></td><td>com<b>ieron</b></td><td>viv<b>ieron</b></td></tr></table><p>Klatsche bei jeder Endung. Achtung: Akzente bei yo und él/ella! Bei -ar und -ir sieht die nosotros-Form genauso aus wie im Präsens. Der Kontext verrät die Zeit.</p>",
-      "audio": "hablé, hablaste, habló, hablamos, hablasteis, hablaron. Comí, comiste, comió, comimos, comisteis, comieron."
+      "audio": "hablé, hablaste, habló, hablamos, hablasteis, hablaron. Comí, comiste, comió, comimos, comisteis, comieron.",
+      "learningAid": {
+        "rule": "Bei regelmäßigen Verben bleibt der Stamm erhalten; die Endung zeigt Person und Zeit.",
+        "hook": "Der Stamm tanzt nicht – nur die Endungen wechseln. Bei yo und él/ella tragen die Endungen einen Akzent.",
+        "simple": "Streiche -ar, -er oder -ir. Setze die Indefinido-Endung für die Person ein. -er und -ir haben dieselben Endungen.",
+        "story": "Auf dem Tanzball behalten die Verben ihren Namen. Nur ihre Schuhe wechseln: hablé, hablaste, habló. Die Akzente sind kleine Kronen.",
+        "example": "hablar → habl- + é = hablé; comer → com- + ió = comió.",
+        "audio": "Der Stamm bleibt. Nur die Endung wechselt. Bei yo und der dritten Person Singular achte auf den Akzent."
+      }
     },
     {
       "id": "irregular",
@@ -20,7 +28,15 @@
       "subtitle": "Stammwechsel in der 3. Person",
       "minutes": 20,
       "lesson": "<p>Nur zwei Plätze sind verhext: <b>él/ella/usted</b> und <b>ellos/ellas/ustedes</b>. Bei bestimmten -ir-Verben wird e zu i oder o zu u.</p><table><tr><th>Verb</th><th>él/ella</th><th>ellos/ellas</th></tr><tr><td>pedir (bitten/bestellen)</td><td>pidió</td><td>pidieron</td></tr><tr><td>preferir (bevorzugen)</td><td>prefirió</td><td>prefirieron</td></tr><tr><td>repetir (wiederholen)</td><td>repitió</td><td>repitieron</td></tr><tr><td>servir (servieren)</td><td>sirvió</td><td>sirvieron</td></tr><tr><td>sentir (fühlen)</td><td>sintió</td><td>sintieron</td></tr><tr><td>dormir (schlafen)</td><td>durmió</td><td>durmieron</td></tr><tr><td>morir (sterben)</td><td>murió</td><td>murieron</td></tr></table><p>Die anderen Personen bleiben regelmäßig: pedí, pediste, pedimos, pedisteis; dormí, dormiste, dormimos, dormisteis.</p><p><b>Merkspruch:</b> Nur er, sie und die vielen bekommen den verzauberten Stamm! Nicht jedes -ir-Verb wechselt.</p><details><summary>Extra: y-Schreibweise (nur falls im Unterricht)</summary><p>Bei leer, creer, oír, caer steht in der 3. Person y: leyó/leyeron, creyó/creyeron, oyó/oyeron, cayó/cayeron. Das ist eine andere Art der Veränderung. Nicht im Hauptquiz oder in der Probe-KA.</p></details>",
-      "audio": "Pedí, pediste, pidió, pedimos, pedisteis, pidieron. Dormí, dormiste, durmió, dormimos, dormisteis, durmieron."
+      "audio": "Pedí, pediste, pidió, pedimos, pedisteis, pidieron. Dormí, dormiste, durmió, dormimos, dormisteis, durmieron.",
+      "learningAid": {
+        "rule": "Bei bestimmten -ir-Verben wechselt der Stamm im Indefinido nur in der dritten Person Singular und Plural: e → i oder o → u.",
+        "hook": "Zeus verzaubert nur zwei Plätze: er/sie und die vielen. dormir wird dort durmió und durmieron.",
+        "simple": "Bei dormir bleiben yo, tú, nosotros und vosotros mit o. Nur él/ella und ellos/ellas bekommen u. Nicht jedes -ir-Verb wechselt.",
+        "story": "Auf dem Olymp sitzen sechs Personen am Tisch. Zeus zaubert nur auf Platz drei und sechs. Dort wird o zu u oder e zu i.",
+        "example": "pedí, pediste, pidió, pedimos, pedisteis, pidieron. dormí, dormiste, durmió, dormimos, dormisteis, durmieron.",
+        "audio": "Nur die dritte Person Singular und Plural. Bei pedir wird e zu i, bei dormir o zu u."
+      }
     },
     {
       "id": "detective",
@@ -28,7 +44,15 @@
       "subtitle": "Wann brauche ich Indefinido?",
       "minutes": 20,
       "lesson": "<p>Du suchst nach fünf Spuren für eine <b>abgeschlossene Handlung</b> in der Vergangenheit:</p><ol><li>Einmalig: Ayer visité a mi amiga.</li><li>Klar begrenzt: Vivimos en Madrid de 2010 a 2015.</li><li>Reihenfolge: Primero bailé, luego comí.</li><li>Plötzlich: De repente, el perro ladró.</li><li>Unterbrechung: Leía cuando sonó el teléfono. (sonó ist das Indefinido.)</li></ol><p><b>Signalwörter:</b> ayer, anteayer, anoche, el lunes pasado, la semana pasada, el año pasado, en 2022, de repente, primero/luego/después. Der Sinn entscheidet, nicht das Signalwort allein.</p><p>Du musst hier nicht das Imperfecto bilden. Erkenne nur die abgeschlossene bzw. unterbrechende Handlung.</p>",
-      "audio": "Ayer visité a mi amiga. Primero bailé, luego comí. De repente, el perro ladró. Leía cuando sonó el teléfono."
+      "audio": "Ayer visité a mi amiga. Primero bailé, luego comí. De repente, el perro ladró. Leía cuando sonó el teléfono.",
+      "learningAid": {
+        "rule": "Das Indefinido bezeichnet abgeschlossene Ereignisse in der Vergangenheit. Der Sinn entscheidet, nicht das Signalwort allein.",
+        "hook": "Sherlock sucht den Punkt am Ende eines Ereignisses: vorbei, einmalig, plötzlich oder in einer Reihenfolge.",
+        "simple": "Frag Dich: Ist das Ereignis abgeschlossen oder passiert es plötzlich? Dann passt oft das Indefinido.",
+        "story": "Sherlock rekonstruiert einen Fall: Erst klingelte das Telefon, dann öffnete jemand die Tür. Jede abgeschlossene Aktion ist eine Spur.",
+        "example": "Ayer visité a mi amiga. Primero bailé, luego comí. Leía cuando sonó el teléfono.",
+        "audio": "Suche nach abgeschlossenen Ereignissen. Ayer, de repente und primero können Hinweise sein. Der Zusammenhang entscheidet."
+      }
     },
     {
       "id": "galicia",
@@ -36,7 +60,15 @@
       "subtitle": "Kultur, Geografie & Essen",
       "minutes": 20,
       "lesson": "<p>Galicia está en el noroeste de España. Su capital es Santiago de Compostela. Es una comunidad autónoma muy verde; en invierno llueve mucho.</p><p>La cultura celta está presente en la música y las tradiciones. El instrumento típico es la gaita. Muchos peregrinos llegan a Santiago por el Camino de Santiago.</p><p>Las islas Cíes tienen playas preciosas, por ejemplo la playa de Rodas. En 2002 ocurrió un desastre en la costa gallega.</p><p>El gallego y el castellano son lenguas oficiales. El gallego se estudia en el colegio y también se usa en la televisión gallega. Se parece al portugués.</p><p>Los platos típicos son el pulpo, los pimientos de Padrón, el pescado y el marisco.</p><p><b>Mini-Merkkette:</b> grün – Regen – Dudelsack – Pilger – Muschel – Tintenfisch – zwei Sprachen.</p>",
-      "audio": "Galicia está en el noroeste de España. Su capital es Santiago de Compostela. Llueve mucho en invierno. La gaita es un instrumento típico. Los peregrinos llegan a Santiago. El gallego y el castellano son lenguas oficiales. El pulpo y los pimientos de Padrón son platos típicos."
+      "audio": "Galicia está en el noroeste de España. Su capital es Santiago de Compostela. Llueve mucho en invierno. La gaita es un instrumento típico. Los peregrinos llegan a Santiago. El gallego y el castellano son lenguas oficiales. El pulpo y los pimientos de Padrón son platos típicos.",
+      "learningAid": {
+        "rule": "Galicien liegt im Nordwesten Spaniens; Hauptstadt ist Santiago de Compostela. Galicisch und Kastilisch sind Amtssprachen.",
+        "hook": "Grün – Regen – Dudelsack – Pilger – Muschel – Tintenfisch – zwei Sprachen.",
+        "simple": "Merke drei Gruppen: Ort und Wetter; Kultur und Pilgerweg; Essen und Sprachen.",
+        "story": "Du wanderst durch das grüne Galicien im Regen. In Santiago hörst Du einen Dudelsack und bestellst pulpo. Auf der Straße hörst Du Galicisch und Spanisch.",
+        "example": "La capital es Santiago de Compostela. La gaita es un instrumento típico. El pulpo es un plato típico.",
+        "audio": "Galicien: Nordwesten, Santiago, Regen, Dudelsack, Pilger, Tintenfisch und zwei Amtssprachen."
+      }
     },
     {
       "id": "vocab",
@@ -44,7 +76,15 @@
       "subtitle": "Vokabeln rund um Galicien",
       "minutes": 15,
       "lesson": "<p>Höre die Wörter an, sage sie laut nach und teste Dich. Bei den Karten kannst Du zwischen Deutsch → Spanisch und Spanisch → Deutsch wechseln. Sprich zuerst, decke dann auf.</p><p>Merke Dir Nomen mit Artikel. Zum Beispiel: <b>la gaita</b> klingt wie ein Dudelsack, <b>el pulpo</b> hat acht Arme. Erfinde ein verrücktes Bild im Kopf.</p><p>Die Wörter stammen aus Deinen Galicien-Buchseiten bzw. sind passende Ergänzungen. Eine separate verbindliche Vokabelliste lag nicht vor.</p>",
-      "audio": "La gaita. El pulpo. El paisaje. La costa. El peregrino. La lengua oficial. La playa. El marisco."
+      "audio": "La gaita. El pulpo. El paisaje. La costa. El peregrino. La lengua oficial. La playa. El marisco.",
+      "learningAid": {
+        "rule": "Lerne Nomen zusammen mit Artikel und rufe die Bedeutung aktiv ab.",
+        "hook": "Ein Tintenfisch mit acht Armen hält ein Schild: el pulpo. Das Bild erinnert Dich an Wort und Artikel.",
+        "simple": "Wort hören, laut wiederholen, Bedeutung aus dem Gedächtnis sagen, erst dann aufdecken.",
+        "story": "Stell Dir einen Dudelsack vor, der auf einem Tintenfisch spielt. La gaita und el pulpo bleiben als Bild zusammen hängen.",
+        "example": "la gaita – der Dudelsack; el pulpo – der Tintenfisch.",
+        "audio": "Sprich die Wörter mit Artikel nach. Decke die Übersetzung erst auf, wenn Du eine Antwort versucht hast."
+      }
     },
     {
       "id": "basics",
@@ -52,7 +92,15 @@
       "subtitle": "Wiederholung von Buchseite 9",
       "minutes": 15,
       "lesson": "<p>Hier sind die wichtigsten Muster von Seite 9:</p><p><b>Vorstellen:</b> Me llamo Lucía. ¿Cómo te llamas? ¿De dónde eres? ¿Cuántos años tienes?</p><p><b>hay / estar:</b> En mi mochila hay un libro. Mis libros están en la mesa.</p><p><b>Adjektive:</b> Mi amiga es simpática, divertida y creativa. Mi amigo es simpático.</p><p><b>gustar:</b> Me gusta bailar. Me gustan los libros. Me gustaría visitar Galicia.</p><p><b>Reflexiv:</b> Me levanto a las siete. Me acuesto a las diez.</p><p><b>Gerundio:</b> Mi madre está cocinando. Mis amigos están comiendo.</p><p><b>Rat:</b> Tienes que estudiar. Debes dormir bien. <b>Plan:</b> Voy a estudiar.</p><p><b>Fähigkeit:</b> Sé bailar. No puedo nadar hoy. <b>Vorschlag:</b> ¿Vamos a nadar? ¿Te apetece tomar un zumo?</p><p><b>Weg:</b> Primero voy todo recto, luego giro a la derecha. <b>Wetter:</b> Hace sol. Llueve. Hace frío. <b>Noten:</b> En Alemania, el uno es la mejor nota; el seis es la peor.</p>",
-      "audio": "Me llamo Lucía. Me gusta bailar. En mi mochila hay un libro. Mi madre está cocinando. Voy a estudiar. Hace sol. ¿Vamos a nadar?"
+      "audio": "Me llamo Lucía. Me gusta bailar. En mi mochila hay un libro. Mi madre está cocinando. Voy a estudiar. Hace sol. ¿Vamos a nadar?",
+      "learningAid": {
+        "rule": "hay sagt, dass etwas vorhanden ist; estar beschreibt unter anderem, wo etwas Bestimmtes ist.",
+        "hook": "hay entdeckt etwas; estar gibt dem bekannten Gegenstand eine Adresse.",
+        "simple": "En mi mochila hay un libro: da ist ein Buch. El libro está en la mesa: das Buch liegt auf dem Tisch.",
+        "story": "Eine Detektivin entdeckt ein Buch in der Tasche: hay. Danach verfolgt sie das bekannte Buch bis zum Tisch: está.",
+        "example": "Hay un libro en la mochila. El libro está en la mesa. Me gusta bailar, me gustan los libros.",
+        "audio": "Hay bedeutet, dass es etwas gibt. Estar sagt, wo etwas Bestimmtes ist. Me gusta mit Singular oder Infinitiv, me gustan mit Plural."
+      }
     }
   ],
   "questions": [
@@ -1495,49 +1543,65 @@
       "id": "v1",
       "term": "la comunidad autónoma",
       "meaning": "die autonome Gemeinschaft",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "Galicia es una ___.",
+      "contextHint": "Galicien ist eine autonome Gemeinschaft."
     },
     {
       "id": "v2",
       "term": "el paisaje",
       "meaning": "die Landschaft",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "Me gusta ___ de Galicia.",
+      "contextHint": "Mir gefällt die Landschaft Galiciens."
     },
     {
       "id": "v3",
       "term": "la tradición",
       "meaning": "die Tradition",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "Conocemos ___ de la música celta.",
+      "contextHint": "Wir kennen die Tradition der keltischen Musik."
     },
     {
       "id": "v4",
       "term": "la cultura celta",
       "meaning": "die keltische Kultur",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "En Galicia está presente ___.",
+      "contextHint": "In Galicien ist die keltische Kultur präsent."
     },
     {
       "id": "v5",
       "term": "la gaita",
       "meaning": "der Dudelsack",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "El músico toca ___.",
+      "contextHint": "Der Musiker spielt den Dudelsack."
     },
     {
       "id": "v6",
       "term": "el instrumento",
       "meaning": "das Instrument",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "Me gusta ___ que toca Ana.",
+      "contextHint": "Mir gefällt das Instrument, das Ana spielt."
     },
     {
       "id": "v7",
       "term": "la costa",
       "meaning": "die Küste",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "Caminamos por ___.",
+      "contextHint": "Wir laufen an der Küste entlang."
     },
     {
       "id": "v8",
       "term": "la playa",
       "meaning": "der Strand",
-      "language": "es-ES"
+      "language": "es-ES",
+      "context": "Vamos a ___.",
+      "contextHint": "Wir gehen zum Strand."
     },
     {
       "id": "v9",
